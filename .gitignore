@@ -1,0 +1,21 @@
+# Compiled binaries
+vector_add
+matrix_mult
+*.o
+*.exe
+
+# CUDA compilation outputs
+*.ptx
+*.cubin
+*.fatbin
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
